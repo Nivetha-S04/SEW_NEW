@@ -16,4 +16,4 @@ A website for managing and showing event details, built using HTML.
 ## Author
 Nivetha S
 3rd year EIE, Sri Sairam Engineering College
-LinkedIn: your link
+LinkedIn: https://www.linkedin.com/in/nivetha-s-081270329?utm_source=share_via&utm_content=profile&utm_medium=member_android
